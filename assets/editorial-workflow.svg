@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="368" viewBox="0 0 720 368" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">article-workflow 写作工作流架构</title>
+  <desc id="desc">题目、原始材料或已有稿件作为输入，可选的样稿与偏好模板也进入 SKILL.md。入口选择本轮需要的选题与研究、写稿与修改或定稿复盘。研究时可使用论据表。</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M1 1 L7 4 L1 7" fill="none" stroke="#41736B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="366" rx="16" fill="#F8FAF8" stroke="#D5E0DB"/>
+  <g fill="none" stroke="#41736B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M178 91 V115 H289 V137" marker-end="url(#arrow)"/>
+    <path d="M542 91 V115 H431 V137" stroke-dasharray="3 5" marker-end="url(#arrow)"/>
+    <path d="M360 211 V230 M125 230 H595"/>
+    <path d="M125 230 V250" marker-end="url(#arrow)"/>
+    <path d="M360 230 V250" marker-end="url(#arrow)"/>
+    <path d="M595 230 V250" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="system-ui,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" text-anchor="middle">
+    <g fill="#FFFFFF" stroke="#B4C9C0">
+      <rect x="35" y="20" width="286" height="71" rx="10"/>
+      <rect x="399" y="20" width="286" height="71" rx="10" stroke-dasharray="5 4"/>
+    </g>
+    <g font-size="20" font-weight="650" fill="#203B34">
+      <text x="178" y="50">本轮材料</text>
+      <text x="542" y="50">作者参考（按需）</text>
+    </g>
+    <g font-size="16" fill="#405E54">
+      <text x="178" y="75">题目、原始资料或旧稿</text>
+      <text x="542" y="75">样稿、参考图或偏好模板</text>
+    </g>
+    <rect x="205" y="139" width="310" height="72" rx="10" fill="#184C42"/>
+    <text x="360" y="169" font-size="21" font-weight="650" fill="#FFFFFF">写作入口 · SKILL.md</text>
+    <text x="360" y="194" font-size="16" fill="#E3F0E9">按本轮交付要求选择起点</text>
+    <g fill="#FFFFFF" stroke="#B4C9C0">
+      <rect x="15" y="252" width="220" height="95" rx="10"/>
+      <rect x="250" y="252" width="220" height="95" rx="10"/>
+      <rect x="485" y="252" width="220" height="95" rx="10"/>
+    </g>
+    <g font-size="20" font-weight="650" fill="#203B34">
+      <text x="125" y="283">选题与研究</text>
+      <text x="360" y="283">写稿与修改</text>
+      <text x="595" y="283">定稿复盘</text>
+    </g>
+    <g font-size="16" fill="#405E54">
+      <text x="125" y="310">确定切口，核实来源</text>
+      <text x="125" y="333">按需整理论据表</text>
+      <text x="360" y="310">组织段落或修改选段</text>
+      <text x="360" y="333">按需配图，审校交付</text>
+      <text x="595" y="310">对照版本和编辑意见</text>
+      <text x="595" y="333">记录改动及适用范围</text>
+    </g>
+  </g>
+</svg>
